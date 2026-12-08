@@ -1,0 +1,7 @@
+﻿.vercel/*
+!.vercel/output/
+.env*
+!.env.example
+node_modules/
+.DS_Store
+
